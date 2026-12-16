@@ -1,11 +1,17 @@
 # AI-Gauge: Your AI Cost & Carbon Meter
 
-> *"You can't optimize what you don't measure."* — AI-Gauge measures your AI costs **before** they happen.
+**Which model would you choose for this prompt?** Compare predicted costs before you run it.
 
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/Ajayvenki2910.ai-gauge)](https://marketplace.visualstudio.com/items?itemName=Ajayvenki2910.ai-gauge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Identifying the right AI model for each task is crucial yet challenging. Developers often default to powerful models out of caution, leading to inflated costs and unnecessary carbon emissions. AI-Gauge provides clarity on model suitability upfront, ensuring efficiency without sacrificing performance. AI-Gauge offers data-driven recommendations, transforming uncertainty into confident decision-making.
+![AI-Gauge browser simulation compares a Python coding task, a short summary and a reasoning problem, then switches to local-only inference.](docs/playground/ai-gauge.gif)
+
+**[Download the interactive playground](https://github.com/Ajayvenki/AI-Gauge/raw/refs/heads/main/docs/playground/index.html)** · [Install AI-Gauge for VS Code](https://marketplace.visualstudio.com/items?itemName=Ajayvenki2910.ai-gauge)
+
+Open the downloaded HTML file in your browser. Choose **Try an example → Reasoning**, then select **Local only** to see which models qualify. No API key or setup required.
+
+The demo uses browser-side rules to simulate model selection. The extension uses a local model and LangGraph. Costs are estimates and the energy index is illustrative. No energy use is measured.
 
 ## What is AI-Gauge?
 
